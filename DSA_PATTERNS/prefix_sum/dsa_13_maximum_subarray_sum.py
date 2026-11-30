@@ -7,16 +7,19 @@ Find the maximum sum of any non-empty contiguous subarray.
 
 def maximum_subarray_sum(numbers):
     # TODO 1: Initialize a variable to store the maximum sum.
+    max_sum=numbers[0]
+    runnning_sum=0
+    for num in numbers:
+        runnning_sum+=num
+        if runnning_sum>max_sum:
+            max_sum=runnning_sum
+        if runnning_sum<0:
+            runnning_sum=0
+        
+        
+    return max_sum
 
-    # TODO 2: Choose each starting index.
 
-    # TODO 3: Reset the running sum for each new starting index.
-
-    # TODO 4: Extend the subarray and update the running sum.
-
-    # TODO 5: Update the maximum sum when necessary.
-
-    pass
 
 
 # Test cases
