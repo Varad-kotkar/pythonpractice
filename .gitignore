@@ -275,3 +275,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 >>>>>>> 97db1f92a87dfd75e82429f87e457228bb9751b4
+
+.project
