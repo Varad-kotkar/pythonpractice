@@ -1,12 +1,12 @@
 
-expenses=[]
-
-id = int(input("Enter Id: "))
+expenses=[]id = int(input("Enter Id: "))
 amt=int(input("Enter Amount : "))
 product=input("Enter the Product Name: ")
 category= input("Enter the Category : ")
 
 expenses.append({"id":id,"amount":amt,"product":product,"category":category})
+
+
 
 # print(expenses)
 
